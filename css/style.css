@@ -566,10 +566,6 @@ h3 {
   min-height: 310px;
 }
 
-.project-grid-large .project-card-copy .text-link {
-  margin-top: 18px;
-}
-
 .project-card-note {
   display: flex;
   min-height: 420px;
